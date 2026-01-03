@@ -1,0 +1,8 @@
+
+{
+  "name": "AgroGuard AI: Plant Health Assistant",
+  "description": "A professional AI-powered tool for farmers to diagnose plant diseases, suggest treatments, and provide agricultural precautions from a simple photo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
