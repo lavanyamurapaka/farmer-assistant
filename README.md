@@ -1,20 +1,68 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌾 Farmer Assistant
 
-# Run and deploy your AI Studio app
+## Overview
+Farmer Assistant is a web application designed to help farmers manage agricultural activities efficiently through a simple and user-friendly interface.
 
-This contains everything you need to run your app locally.
+## Features
+- User Registration and Login
+- Farmer Dashboard
+- Crop Management
+- Farm Activity Tracking
+- Secure Authentication
+- Responsive User Interface
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+## Tech Stack
 
-## Run Locally
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- JavaScript
 
-**Prerequisites:**  Node.js
+### Backend
+- FastAPI
+- Python
+
+### Database
+- PostgreSQL
+
+## Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/lavanyamurapaka/farmer-assistant.git
+```
+
+2. Install backend dependencies
+```bash
+pip install -r requirements.txt
+```
+
+3. Install frontend dependencies
+```bash
+npm install
+```
+
+4. Run the backend
+```bash
+uvicorn main:app --reload
+```
+
+5. Run the frontend
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```
+farmer-assistant/
+├── backend/
+├── frontend/
+├── database/
+├── README.md
+```
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## License
+This project is developed for educational purposes.
